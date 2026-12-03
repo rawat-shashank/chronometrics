@@ -1,4 +1,5 @@
 from fastapi import APIRouter
+
 from app.database import get_db_connection
 
 router = APIRouter(prefix="/api/workouts", tags=["workouts"])
